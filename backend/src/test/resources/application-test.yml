@@ -1,0 +1,11 @@
+de:
+  flapdoodle:
+    mongodb:
+      embedded:
+        version: 7.0.12
+
+app:
+  seed:
+    enabled: false
+  upload:
+    dir: ${java.io.tmpdir}/htqltd-test-uploads

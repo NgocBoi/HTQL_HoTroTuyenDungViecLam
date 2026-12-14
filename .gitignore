@@ -1,0 +1,17 @@
+# Backend
+backend/target/
+backend/uploads/
+backend/.env
+backend/src/main/resources/application-local.yml
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Tools & IDEs
+.tools/
+.idea/
+*.iml
+.vscode/
+.DS_Store
