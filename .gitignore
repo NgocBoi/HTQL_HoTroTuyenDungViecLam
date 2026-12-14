@@ -16,4 +16,7 @@ frontend/.env
 .vscode/
 .DS_Store
 
-Docs_hide
+# Private docs
+Docs_hide/
+docs_hide/
+docs/
