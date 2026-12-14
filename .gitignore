@@ -15,3 +15,5 @@ frontend/.env
 *.iml
 .vscode/
 .DS_Store
+
+Docs_hide
